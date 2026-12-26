@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://akilrafuna.github.io/AgronQerimi/sitemap.xml
